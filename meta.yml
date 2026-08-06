@@ -46,8 +46,8 @@ license:
   identifier: MIT
 
 supported_coq_versions:
-  text: 9.0 or later
-  opam: '{>= "9.0"}'
+  text: 9.0 or later, except 9.2
+  opam: '{>= "9.0" & (< "9.2~" | >= "9.3~")}'
 
 tested_coq_nix_versions:
 - coq_version: 'master'

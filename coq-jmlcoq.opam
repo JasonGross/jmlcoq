@@ -18,8 +18,8 @@ verified runtime assertion checker for JML."""
 
 build: ["dune" "build" "-p" name "-j" jobs]
 depends: [
-  "dune" {>= "3.21"}
-  "coq" {>= "9.0"}
+  "dune" {>= "3.23"}
+  "coq" {>= "9.0" & (< "9.2~" | >= "9.3~")}
 ]
 
 tags: [

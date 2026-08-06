@@ -40,7 +40,7 @@ verified runtime assertion checker for JML.
 - Coq-community maintainer(s):
   - Karl Palmskog ([**@palmskog**](https://github.com/palmskog))
 - License: [MIT License](LICENSE)
-- Compatible Coq versions: 9.0 or later
+- Compatible Coq versions: 9.0 or later, except 9.2
 - Additional dependencies: none
 - Coq namespace: `JML`
 - Related publication(s):
