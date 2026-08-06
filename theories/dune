@@ -1,5 +1,6 @@
-(coq.theory
+(rocq.theory
  (name JML)
  (package coq-jmlcoq)
+ (theories Stdlib)
  (synopsis "Coq definition of the JML specification language and a verified runtime assertion checker for JML")
  (flags :standard -w -notation-overridden))
