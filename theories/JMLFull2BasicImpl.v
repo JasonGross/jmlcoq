@@ -788,7 +788,8 @@ Import EXPRESSION_NOTATIONS_P.
       signals (ET n) P ↝ signals (Exception e) (e instanceof ET) ==> [(ET)e / n] P
      *)
     Definition desugarSignals : list FULL_SPEC_CASE.t -> list FULL_SPEC_CASE.t . (* (specs:list FULL_SPEC_CASE.t) : list FULL_SPEC_CASE.t := *)
-    refine (fun specs => 
+    Proof.
+    refine (fun specs =>
       let mapF (tag : ClauseTag) (data : {d:MethodSpecClause | tag = TAG.tagOf d}) := 
         let (d,P) := data in
         match tag as c return (tag = c -> MethodSpecClause) with
@@ -801,7 +802,6 @@ Import EXPRESSION_NOTATIONS_P.
         FULL_SPEC_CASE.Build_t sct v r cc (clausesMap (TAG.mapTag mapF) case) in
 
       map desugar1 specs).
-    Proof.
       rewrite P0 in data.
       case data; intros.
       exists x.

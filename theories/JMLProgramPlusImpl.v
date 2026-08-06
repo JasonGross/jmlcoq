@@ -2790,7 +2790,7 @@ End Make.
 Module MakePlus <: PROGRAM_PLUS.
   Module Program := Make.
   Export Program.
-  Module METHODSPEC_PLUS := Make.METHODSPEC_PLUS.
+  Module METHODSPEC_PLUS := Program.METHODSPEC_PLUS.
 End MakePlus.
 
 Module P := MakePlus.

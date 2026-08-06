@@ -58,15 +58,8 @@ Qed.
 
 Lemma Zeq_spec : forall (x y:Z), if Zeq_bool x y then x = y else x<>y.
 Proof.
- unfold Zeq_bool; intros.
- case_eq (x ?= y)%Z.
- - apply Z.compare_eq_iff.
- - intro.
-   rewrite Z.compare_lt_iff in H.
-   auto with zarith.
- - intro.
-   rewrite Z.compare_gt_iff in H.
-   auto with zarith.
+ intros x y.
+ destruct (Z.eqb_spec x y); assumption.
 Qed.
 
 Definition nat_of_N (n : N) : nat := match n with
